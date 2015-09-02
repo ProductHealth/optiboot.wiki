@@ -3,7 +3,7 @@
 Follow these steps to generate the hex file for the bootloader for the Product Health Battery Sensor
 
 1. Ensure you have the AVR GCC toolchain installed. [[mac](https://www.obdev.at/products/crosspack/index.html)] [Linux: install from package manager] [Windows: haven't tried]
-2. Checkout the "batterysensor" branch of this repository
+2. Check out this repository
 3. cd into the `optiboot/bootloaders/optiboot` directory
 4. To build the hex file, run `make batterysensor`
 
