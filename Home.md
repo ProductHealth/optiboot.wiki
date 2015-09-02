@@ -8,3 +8,5 @@ Welcome to the optiboot wiki!<br>
 * [[GoodQuestions]] - Frequently asked technical questions
 * [[OtherVersions]] - 3rd party optiboot derivatives with interesting features.
 * [[Virtual-Boot-Partition]] - More about the Virtual Boot Partition.
+
+For the Product Health build, see [[Batterysensor]]
